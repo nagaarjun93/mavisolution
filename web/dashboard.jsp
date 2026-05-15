@@ -50,6 +50,11 @@ if(user == null){
         </form>
     </div>
 
+    <!-- UPLOAD -->
+    <div class="text-center mt-4">
+        <a href="upload.jsp" class="text-cyan-400">Upload a file</a>
+    </div>
+
     <!-- LOGOUT -->
     <div class="text-center mt-4">
         <a href="logout.jsp" class="text-red-400">Logout</a>
